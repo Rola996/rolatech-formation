@@ -1,0 +1,14 @@
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[dev]
+  command = "npm run dev"
+  framework = "#auto"
+
+# Redirect for Netlify Forms (if used)
+[[redirects]]
+  from = "/thankyou"
+  to = "/thankyou.html"
+  status = 200
